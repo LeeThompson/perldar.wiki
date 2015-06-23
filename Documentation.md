@@ -1,6 +1,6 @@
 [[Overview]]
 
-[[Prequisites]]
+[[Prerequisites]]
 
 [[Known Issues]]
 
