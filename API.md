@@ -1,4 +1,6 @@
-**External Option Calls**
+# API
+
+## Setting Options
 
 Call|Description
 :----|:----
@@ -22,7 +24,30 @@ Call|Description
 `setCommunity(string)`|Set the SNMP Community (SNMP Only).  Default is `public`.
 
 
-**Notes**
+
+
+
+## Functions
+
+Call|Description
+:----|:----
+`loadReadyNASLibrary(string)`|Loads the appropriate library based upon the contents of 'string'.  Valid values are `SNMP`, `MULTICAST` and `UNICAST`.  It is not case-sensitive.    
+`loadReadyNASData(void)`|Uses UPNP to discover units and loads internal structures. 
+`getBytesRead(void)`|Returns an integer with the byte count of data read over the network.
+`getUnitAddresses(void)`|Returns a sorted, `|` delimited list of IP addresses of ReadyNAS units that information is available on.
+`getUnitMACs(void)`|Returns a sorted, `|` delimited list of hostnames of ReadyNAS units that information is available on.
+`getUnitHosts(void)`|Returns a sorted, `|` delimited list of hostnames of ReadyNAS units that information is available on.
+`getUnitCount(void)`|Returns a count of the number of ReadyNAS units that information is available on.
+`getUnitData(IP Address)`|Returns the raw data packet for the IP address given. (SMTP: Returns the IP address passed in.)
+`getLibraryVersion(void)`|Returns a string with the version number of the library.
+`getLibraryTitle(void)`|Returns a string with the title of the library.
+`parseReadyNASData(raw_packet)`|Returns a macindex of the raw_packet (or IP with the SNMP version)
+`getUnitIP(mac_index)`|Returns the IP address of the unit
+`getUnitMAC(IP Address)`|Returns the macindex of the unit
+`getLastError(void)`|Returns the most recent error text (not fully implemented)
+
+
+### Notes
 
 *1 Please note that adding an IP directly will effectively shut off any discovery/auto-detection.
 
