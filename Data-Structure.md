@@ -1,6 +1,7 @@
 `$unit{MAC_INDEX}{ITEM}{INSTANCE}`
 
 **Items:**
+
          `models		Model Data		(Not available with SNMP)`
 
 	`os			OS Data`
