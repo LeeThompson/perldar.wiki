@@ -4,7 +4,7 @@ There are four versions of this library:
 * SNMP			readynas-snmp.pl
 * HYBRID		readynas-hybrid.pl
 
-There is a fifth file, that is an optional loader (see the LOADER section
+There is a fifth file, that is an optional loader (see the [[Documentation:LOADER]] section
 for instructions) called "readynas.pl".
 
 This library is for getting status information from NETGEAR ReadyNAS units  
