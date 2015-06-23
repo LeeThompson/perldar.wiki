@@ -1,4 +1,4 @@
-Running perldar _directly_ on NETGEAR ReadyNAS is possible with some caveats (shown below) and the root ssh module **must **be enabled.    
+Running perldar _directly_ on NETGEAR ReadyNAS is possible with some caveats (shown below) and the root ssh module **must** be enabled.    
 
 NOTE: The multicast version does _not_ work properly on the sparc models (600/NV/NV+).   
 
