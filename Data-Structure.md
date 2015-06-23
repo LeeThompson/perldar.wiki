@@ -1,7 +1,7 @@
 `$unit{MAC_INDEX}{ITEM}{INSTANCE}`
 
-Items:
-`	models			Model Data		(Not available with SNMP)`
+**Items:**
+         `models		Model Data		(Not available with SNMP)`
 
 	`os			OS Data`
 
@@ -17,7 +17,7 @@ Items:
 
 	`ups			UPS Data		(Not available with SNMP)`
 
-	`volumes			Volumes Data`
+	`volumes		Volumes Data`
 
 	`disks			Disks Data`
 
@@ -34,11 +34,11 @@ Items:
 	`boot			Boot Status 		(Not available with SNMP)`
 
 
-A MAC_INDEX is a MAC Address without spaces or colons.
+* A MAC_INDEX is a MAC Address without spaces or colons.
 
-An INSTANCE of 0 is a total or summary.
+* An INSTANCE of 0 is a total or summary.
 
 
-For example:
+_For example:_
 
 `$unit{000DA2011817}{volumes}{0}` will contain information about the active volume on the ReadyNAS with the MAC address of "`00:0D:A2:01:18:17`".
