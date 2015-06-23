@@ -1,0 +1,1 @@
+Error handling is rather minimal at the moment and is now the focus of the project.
