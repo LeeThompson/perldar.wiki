@@ -1,7 +1,7 @@
 **External Option Calls**
 
-:Call|:Description
-----|----
+Call|Description
+:----|:----
 `addUnit(IP Address)`|Scan this specific ReadyNAS unit.   Please note that adding an IP directly will effectively shut off any discovery/auto-detection.
 `setOptionRequireUniqueHosts(0..1)`|Require HOSTNAMEs to be unique (in addition to IP and MAC addresses)
 `setOptionVerbose(0..1)`|Show VERBOSE messages
