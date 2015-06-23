@@ -2,24 +2,42 @@
 
 Items:
 `	models			Model Data		(Not available with SNMP)`
+
 	`os			OS Data`
+
 	`hostname		Hostname`
+
 	`ipaddr			IP Address`
+
 	`mac			MAC Address`
+
 	`fan			Fan Data`
+
  	`tmps			Temperature Data`
+
 	`ups			UPS Data		(Not available with SNMP)`
+
 	`volumes			Volumes Data`
+
 	`disks			Disks Data`
+
 	`system			System Data Tree	(SNMP Only)`
+
 	`uptime			System Uptime		(SNMP Only)`
+
 	`memory			System Memory 		(SNMP Only)`
+
 	`processes		System Process Count	(SNMP Only)`
+
 	`uname			System Uname		(SNMP Only)`
+
 	`boot			Boot Status 		(Not available with SNMP)`
 
+
 A MAC_INDEX is a MAC Address without spaces or colons.
+
 An INSTANCE of 0 is a total or summary.
+
 
 For example:
 
