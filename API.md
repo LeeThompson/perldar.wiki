@@ -25,6 +25,7 @@ Call|Description
 **Notes**
 
 *1 Please note that adding an IP directly will effectively shut off any discovery/auto-detection.
+
 *2 UPNP Only
 
 *3 Has no effect when using SNMP.
